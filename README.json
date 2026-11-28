@@ -21,10 +21,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-11-26T10:14:53Z",
-                "open_issues": 369,
+                "open_issues": 370,
                 "owner": "ggml-org",
                 "repo": "whisper.cpp",
-                "stars": 55593,
+                "stars": 55613,
                 "topics": [
                   "inference",
                   "openai",
@@ -45,10 +45,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-26T10:14:53Z",
-            "open_issues": 369,
+            "open_issues": 370,
             "owner": "ggml-org",
             "repo": "whisper.cpp",
-            "stars": 55593,
+            "stars": 55613,
             "topics": [
               "inference",
               "openai",
@@ -76,7 +76,7 @@
             "open_issues": 32,
             "owner": "SYSTRAN",
             "repo": "faster-whisper",
-            "stars": 27072,
+            "stars": 27094,
             "topics": [
               "deep-learning",
               "inference",
@@ -103,10 +103,10 @@
             "language": "Python",
             "license": "BSD-2-Clause",
             "last_commit": "2026-11-21T12:32:21Z",
-            "open_issues": 227,
+            "open_issues": 228,
             "owner": "m-bain",
             "repo": "whisperX",
-            "stars": 25894,
+            "stars": 26141,
             "topics": [
               "asr",
               "speech",
@@ -133,7 +133,7 @@
             "open_issues": 135,
             "owner": "sanchit-gandhi",
             "repo": "whisper-jax",
-            "stars": 4675,
+            "stars": 4674,
             "topics": [
               "deep-learning",
               "jax",
@@ -160,7 +160,7 @@
             "open_issues": 52,
             "owner": "linto-ai",
             "repo": "whisper-timestamped",
-            "stars": 2859,
+            "stars": 2860,
             "topics": [
               "asr",
               "attention-is-all-you-need",
@@ -277,11 +277,11 @@
             "id": 540842713,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T17:09:19Z",
+            "last_commit": "2026-11-28T13:18:02Z",
             "open_issues": 18,
             "owner": "chidiwilliams",
             "repo": "buzz",
-            "stars": 23139,
+            "stars": 23156,
             "topics": [
               "whisper"
             ]
@@ -300,11 +300,11 @@
             "id": 875661263,
             "language": "Swift",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T17:48:56Z",
-            "open_issues": 174,
+            "last_commit": "2026-11-28T12:34:48Z",
+            "open_issues": 175,
             "owner": "Beingpax",
             "repo": "VoiceInk",
-            "stars": 7230,
+            "stars": 7236,
             "topics": [
               "macos",
               "macos-app",
@@ -351,11 +351,11 @@
             "id": 1156604835,
             "language": "Swift",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T22:51:20Z",
-            "open_issues": 82,
+            "last_commit": "2026-11-28T14:27:36Z",
+            "open_issues": 83,
             "owner": "TypeWhisper",
             "repo": "typewhisper-mac",
-            "stars": 1946,
+            "stars": 1948,
             "topics": [
               "apple-silicon",
               "dictation",
@@ -424,7 +424,7 @@
             "open_issues": 23,
             "owner": "woheller69",
             "repo": "whisperIME",
-            "stars": 662,
+            "stars": 663,
             "topics": [
               "android",
               "on-device-ai",
@@ -495,7 +495,7 @@
                 "id": 550775432,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-11T04:47:51Z",
+                "last_commit": "2026-11-28T17:47:36Z",
                 "open_issues": 39,
                 "owner": "schibsted",
                 "repo": "WAAS",
@@ -609,7 +609,7 @@
             "open_issues": 42,
             "owner": "MahmoudAshraf97",
             "repo": "whisper-diarization",
-            "stars": 5675,
+            "stars": 5676,
             "topics": [
               "asr",
               "speaker-diarization",
@@ -637,7 +637,7 @@
             "open_issues": 10,
             "owner": "Purfview",
             "repo": "whisper-standalone-win",
-            "stars": 3255,
+            "stars": 3256,
             "topics": [
               "asr",
               "ctranslate2",
@@ -674,7 +674,7 @@
             "open_issues": 24,
             "owner": "m1guelpf",
             "repo": "yt-whisper",
-            "stars": 1441,
+            "stars": 1440,
             "topics": [
               "ffmpeg",
               "openai",
@@ -916,10 +916,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-31T17:19:19Z",
-            "open_issues": 189,
+            "open_issues": 190,
             "owner": "openai",
             "repo": "whisper",
-            "stars": 113661,
+            "stars": 113653,
             "topics": []
           },
           "first_seen": "2026-08-29T00:08:46.138Z"
@@ -946,7 +946,7 @@
             "open_issues": 6,
             "owner": "sindresorhus",
             "repo": "awesome-chatgpt",
-            "stars": 6510,
+            "stars": 6513,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -966,7 +966,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:45:06.635Z",
+    "last_updated": "2026-11-28T22:15:04.212Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system developed by OpenAI",
